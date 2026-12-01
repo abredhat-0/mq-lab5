@@ -4,4 +4,5 @@ updates:
     directory: "/"
     schedule:
       interval: "daily"
-    # abos N3 4736
+    open-pull-requests-limit: 5
+    # abos ride 5700

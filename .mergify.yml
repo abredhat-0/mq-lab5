@@ -8,12 +8,3 @@ merge_protections:
     success_conditions:
       - "#approved-reviews-by >= 1"
       - check-success = ci
-
-pull_request_rules:
-  - name: dismiss stale approvals
-    conditions:
-      - base = main
-    actions:
-      dismiss_reviews:
-        approved: true
-        changes_requested: false
