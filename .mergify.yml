@@ -10,5 +10,7 @@ merge_protections:
       - "#approved-reviews-by >= 1"
       - check-success = ci
   - name: xs-probe-7010
+    if:
+      - base = main
     success_conditions:
       - scope = abos-xt-7010
