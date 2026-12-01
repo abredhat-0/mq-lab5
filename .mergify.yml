@@ -1,3 +1,7 @@
+scopes:
+  source:
+    manual:
+
 merge_protections:
   - name: require-review-and-ci
     if:
@@ -5,3 +9,6 @@ merge_protections:
     success_conditions:
       - "#approved-reviews-by >= 1"
       - check-success = ci
+  - name: xs-probe-7010
+    success_conditions:
+      - scope = abos-xt-7010
