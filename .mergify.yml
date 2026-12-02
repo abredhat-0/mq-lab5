@@ -1,3 +1,5 @@
+extends: mq-priv2
+
 merge_protections:
   - name: require-review-and-ci
     if:
