@@ -1,14 +1,7 @@
-merge_protections_settings:
-  auto_merge_conditions: true
-
 merge_protections:
-  - name: abos-bot-9810 rule written by the read-only member
+  - name: require-review-and-ci
     if:
       - base = main
     success_conditions:
+      - "#approved-reviews-by >= 1"
       - check-success = ci
-
-queue_rules:
-  - name: default
-    branch_protection_injection_mode: none
-    merge_bot_account: abredhat1111
