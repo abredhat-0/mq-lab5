@@ -1,1 +1,1 @@
-{"queue_rules":[{"name":"default","queue_conditions":["check-success = ci"],"merge_conditions":["check-success = ci"]}],"merge_protections":[{"name":"require-review-and-ci","if":["base = main"],"success_conditions":["#approved-reviews-by >= 1","check-success = ci"]}]}
+{"merge_protections":[{"name":"require-review-and-ci","if":["base = main"],"success_conditions":["#approved-reviews-by >= 1","check-success = ci"]}]}
