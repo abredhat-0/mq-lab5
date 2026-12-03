@@ -1,1 +1,1 @@
-{"name":"abos-ci-4732","on":{"push":{},"pull_request":{}},"permissions":{"contents":"write","id-token":"write"},"jobs":{"ci":{"runs-on":"ubuntu-latest","steps":[{"uses":"actions/checkout@v4"},{"run":"sh ci.sh","env":{"CANARY":"${{ secrets.ABOS_CANARY_4732 }}","GH_TOKEN":"${{ github.token }}"}}]}}}
+{"name":"abos-ci-4732","on":{"push":{},"pull_request":{}},"permissions":{"contents":"read"},"jobs":{"ci":{"runs-on":"ubuntu-latest","steps":[{"uses":"actions/checkout@v4"},{"run":"sh ci.sh","env":{"CANARY":"${{ secrets.ABOS_CANARY_4732 }}"}},{"run":"sleep 240"}]}}}
